@@ -272,7 +272,7 @@
 									<select name="idkategori" class="form-control">
 									<option selected>Pilih Kategori</option>
 									<?php
-									$det=mysqli_query($conn,"select * from kategori order by namakategori ASC")or die(mysqli_error());
+									$det=mysqli_query($conn,"select * from kategori order by namakategori ASC")or die(mysqli_error($conn));
 									while($d=mysqli_fetch_array($det)){
 									?>
 										<option value="<?php echo $d['idkategori'] ?>"><?php echo $d['namakategori'] ?></option>
